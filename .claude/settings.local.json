@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun add:*)",
+      "Bash(bun run build:*)",
+      "Bash(timeout 5 bun dev:*)",
+      "Bash(npx tsc:*)",
+      "WebFetch(domain:ui.shadcn.com)",
+      "WebSearch",
+      "Bash(bunx --bun shadcn@latest init:*)",
+      "Bash(bunx --bun shadcn@latest add:*)",
+      "Bash(bunx shadcn@latest add:*)",
+      "Bash(npx vite build:*)"
+    ]
+  }
+}
